@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# API Keys and Sensitive Data
+*api*.txt
+*.key
+.env
+config.ini
+secrets.txt
+shodanapi.txt
+
+# Results and Logs
+*.csv
+*.json
+results/
+*.log
+
+# Wordlists (large files)
+# subdomains.txt
+
+# Virtual Environment
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
